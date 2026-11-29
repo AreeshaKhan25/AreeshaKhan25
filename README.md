@@ -12,6 +12,7 @@
 - 🔬 &nbsp;Currently deep in **synthetic data generation**: copulas, utility scoring and privacy attacks
 - 💬 &nbsp;Ask me about **deadlock detection**, **Gaussian copulas**, or wiring Stripe into a Flutter app
 - 🧪 &nbsp;I like problems where the hard part is *proving* the thing works, not getting it to run
+- 🌐 &nbsp;Portfolio: **[areeshakhan25.github.io](https://areeshakhan25.github.io/)**
 
 <br>
 
@@ -74,18 +75,39 @@ hit at once.
 <tr>
 <td valign="top">
 
+### [Campus Navigator](https://github.com/AreeshaKhan25/campus-navigator)
+
+</td>
+<td valign="top">
+
+Multi-university, role-based campus wayfinding — because "turn left at the Central Lawn" is a
+routing problem *and* a permissions problem.
+
+Live OpenStreetMap routing with off-route detection and arrival thresholds, a pgvector-backed
+RAG assistant over campus data, and an admin route editor so each university maintains its own
+map instead of filing a ticket.
+
+[**Live demo**](https://areeshakhan25.github.io/campus-navigator/) &nbsp;·&nbsp; Flutter · Supabase · pgvector
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
 ### [AeroTAXI](https://github.com/AreeshaKhan25/AeroTAXI)
 
 </td>
 <td valign="top">
 
-The same airport transfer product, built **three times on purpose**: as a Flutter app, as a
-Laravel site, and as classical PHP with a hand-rolled router and no framework at all.
+The same airport transfer product, built **four times on purpose**: as a Flutter app, as a
+Laravel site, as classical PHP with a hand-rolled router and no framework at all, and as a
+production React 18 + TypeScript front end over an Express API with Stripe and an admin back
+office.
 
-Writing the third one is what taught me which parts of a framework are load-bearing and which
-are convenience.
+Writing the no-framework one is what taught me which parts of a framework are load-bearing and
+which are convenience.
 
-[Flutter](https://github.com/AreeshaKhan25/AeroTAXI) &nbsp;·&nbsp; [Laravel](https://github.com/AreeshaKhan25/aerotaxi_WEB) &nbsp;·&nbsp; [Zero-dependency PHP](https://github.com/AreeshaKhan25/aerotaxi-php)
+[**Live (React)**](https://aerotaxi-uk.vercel.app) &nbsp;·&nbsp; [Flutter](https://github.com/AreeshaKhan25/AeroTAXI) &nbsp;·&nbsp; [Laravel](https://github.com/AreeshaKhan25/aerotaxi_WEB) &nbsp;·&nbsp; [Zero-dependency PHP](https://github.com/AreeshaKhan25/aerotaxi-php) &nbsp;·&nbsp; [React + TS](https://github.com/AreeshaKhan25/AeroTaxi-React)
 
 </td>
 </tr>
@@ -115,12 +137,12 @@ Kept public because knowing what Tailwind is doing for you is worth more than kn
 <div align="center">
 
 <img src="https://img.shields.io/badge/TypeScript-30%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 30 percent" />
-<img src="https://img.shields.io/badge/PHP%20%2F%20Laravel-30%25-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP and Laravel 30 percent" />
-<img src="https://img.shields.io/badge/Python-18%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 18 percent" />
-<img src="https://img.shields.io/badge/Dart%20%2F%20Flutter-11%25-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart and Flutter 11 percent" />
-<img src="https://img.shields.io/badge/HTML%20%2F%20CSS-7%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML and CSS 7 percent" />
+<img src="https://img.shields.io/badge/Dart%20%2F%20Flutter-26%25-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart and Flutter 26 percent" />
+<img src="https://img.shields.io/badge/PHP%20%2F%20Laravel-20%25-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP and Laravel 20 percent" />
+<img src="https://img.shields.io/badge/Python-12%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 12 percent" />
+<img src="https://img.shields.io/badge/HTML%20%2F%20CSS-8%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML and CSS 8 percent" />
 
-<sub>Share of 3.2 MB of code across eight public repositories.</sub>
+<sub>Share of 4.7 MB of code across ten public repositories.</sub>
 
 <br>
 <br>
@@ -135,6 +157,7 @@ Kept public because knowing what Tailwind is doing for you is worth more than kn
 
 **Open to software engineering internships and junior roles.**
 
+<a href="https://areeshakhan25.github.io/"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/areeshakhan12/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/AreeshaKhan25?tab=repositories"><img src="https://img.shields.io/badge/All_repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Browse repositories" /></a>
 
