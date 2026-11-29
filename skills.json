@@ -1,0 +1,43 @@
+[
+  {
+    "group": "Languages",
+    "items": [
+      { "name": "Python",     "slug": "py" },
+      { "name": "TypeScript", "slug": "ts" },
+      { "name": "JavaScript", "slug": "js" },
+      { "name": "Dart",       "slug": "dart" },
+      { "name": "PHP",        "slug": "php" },
+      { "name": "HTML5",      "slug": "html" },
+      { "name": "CSS3",       "slug": "css" },
+      { "name": "Bash",       "slug": "bash" }
+    ]
+  },
+  {
+    "group": "Frameworks & Libraries",
+    "items": [
+      { "name": "FastAPI",      "slug": "fastapi" },
+      { "name": "React",        "slug": "react" },
+      { "name": "Next.js",      "slug": "nextjs" },
+      { "name": "Flutter",      "slug": "flutter" },
+      { "name": "Laravel",      "slug": "laravel" },
+      { "name": "Express",      "slug": "express" },
+      { "name": "Node.js",      "slug": "nodejs" },
+      { "name": "scikit-learn", "slug": "sklearn" },
+      { "name": "Tailwind",     "slug": "tailwind" }
+    ]
+  },
+  {
+    "group": "Data, Infra & Tooling",
+    "items": [
+      { "name": "PostgreSQL",  "slug": "postgres" },
+      { "name": "SQLite",      "slug": "sqlite" },
+      { "name": "Supabase",    "slug": "supabase" },
+      { "name": "Firebase",    "slug": "firebase" },
+      { "name": "Docker",      "slug": "docker" },
+      { "name": "GH Actions",  "slug": "githubactions" },
+      { "name": "Vercel",      "slug": "vercel" },
+      { "name": "Git",         "slug": "git" },
+      { "name": "Linux",       "slug": "linux" }
+    ]
+  }
+]

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 — Areesha Khan</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#08090B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<!-- Self-contained on purpose: a 404 is served from arbitrary paths,
+     so it must not depend on relative asset URLs. -->
+<style>
+  :root{
+    --ink:#08090B; --text:#E9EBEE; --muted:#8D95A1; --faint:#5B6370;
+    --violet:#8B5CF6; --green:#2EA043; --line:rgba(255,255,255,.085);
+    --line-mid:rgba(255,255,255,.14);
+    --mono:"IBM Plex Mono",ui-monospace,monospace;
+    --sans:"IBM Plex Sans",system-ui,sans-serif;
+    --display:"Instrument Serif",Georgia,serif;
+    --ease:cubic-bezier(.22,1,.36,1);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    background:var(--ink); color:var(--text); font-family:var(--sans); font-weight:300;
+    min-height:100svh; display:grid; place-items:center; text-align:center;
+    padding:2rem 1.5rem; position:relative; overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  body::before{
+    content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+    background-image:
+      linear-gradient(to right,var(--line) 1px,transparent 1px),
+      linear-gradient(to bottom,var(--line) 1px,transparent 1px);
+    background-size:72px 72px;
+    mask-image:radial-gradient(ellipse 80% 60% at 50% 40%,#000 10%,transparent 72%);
+    -webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 40%,#000 10%,transparent 72%);
+  }
+  body::after{
+    content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+    background:radial-gradient(620px 420px at 50% 20%,rgba(139,92,246,.17),transparent 70%);
+  }
+  main{position:relative; z-index:1; max-width:640px}
+  .tagline{
+    font-family:var(--mono); font-size:.688rem; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--faint); margin-bottom:1.6rem; display:flex; align-items:center;
+    justify-content:center; gap:.6rem;
+  }
+  .tagline i{width:6px;height:6px;border-radius:50%;background:var(--violet);display:inline-block}
+  .code{
+    font-family:var(--display); font-size:clamp(6rem,26vw,15rem); line-height:.82;
+    letter-spacing:-.045em; margin-bottom:1.4rem;
+  }
+  .code em{font-style:italic; color:var(--violet)}
+  h1{font-family:var(--display); font-weight:400; font-size:clamp(1.5rem,4.5vw,2.1rem);
+     line-height:1.2; margin-bottom:.9rem}
+  p{color:var(--muted); max-width:44ch; margin:0 auto 2.2rem; line-height:1.65}
+  .row{display:flex; flex-wrap:wrap; gap:.7rem; justify-content:center}
+  a.btn{
+    display:inline-flex; align-items:center; gap:.55rem;
+    padding:.75rem 1.35rem; border:1px solid var(--line-mid); border-radius:2px;
+    color:var(--text); text-decoration:none;
+    font-family:var(--mono); font-size:.72rem; font-weight:500;
+    letter-spacing:.13em; text-transform:uppercase;
+    transition:color .3s var(--ease),border-color .3s var(--ease),
+               background .3s var(--ease),transform .3s var(--ease);
+  }
+  a.btn:hover{color:#fff; border-color:var(--violet);
+              background:rgba(139,92,246,.18); transform:translateY(-2px)}
+  a.btn.solid{background:var(--violet); border-color:var(--violet); color:#fff}
+  a.btn.solid:hover{background:#fff; border-color:#fff; color:var(--ink)}
+  .sig{
+    margin-top:3rem; font-family:var(--mono); font-size:.625rem; letter-spacing:.14em;
+    text-transform:uppercase; color:var(--faint);
+  }
+  .sig a{color:var(--muted); text-decoration:none}
+  .sig a:hover{color:var(--violet)}
+  @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <p class="tagline"><i></i> Route not found</p>
+  <div class="code">4<em>0</em>4</div>
+  <h1>This path returned nothing.</h1>
+  <p>
+    Which is at least a deterministic failure. The page you asked for does not exist —
+    but everything that does is one click away.
+  </p>
+  <div class="row">
+    <a class="btn solid" href="/">Home</a>
+    <a class="btn" href="https://github.com/AreeshaKhan25" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/areeshakhan12/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <p class="sig">
+    <a href="/">Areesha Khan — Software Engineer</a>
+  </p>
+</main>
+<script>
+  /* This page is also served from a GitHub Pages *project* site
+     (/<repo>/...), where "/" is not the site root. Repoint home links. */
+  (function () {
+    var seg = location.pathname.split('/')[1];
+    if (!seg || seg.indexOf('.html') > -1) return;
+    document.querySelectorAll('a[href="/"]').forEach(function (a) {
+      a.setAttribute('href', '/' + seg + '/');
+    });
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+[
+  {
+    "name": "DataSeed",
+    "desc": "Privacy-safe synthetic tabular, relational and document data that grades its own output. Train-on-synthetic/test-on-real utility, Kolmogorov–Smirnov fidelity, a membership-inference attack for leakage, and a detection AUC that catches a broken joint structure — then refuses to export when the scores fail.",
+    "image": "dataseed",
+    "categories": ["ml", "web"],
+    "stack": ["Python", "FastAPI", "scikit-learn", "Docker"],
+    "badge": "317 tests · no GPU",
+    "featured": true,
+    "links": {
+      "view": "https://dataseed.169.58.151.43.sslip.io/",
+      "code": "https://github.com/AreeshaKhan25/DataSeed"
+    }
+  },
+  {
+    "name": "CUIScheduler",
+    "desc": "Campus resource scheduling that runs operating-systems theory against real contention instead of fake processes. Banker's algorithm decides whether a booking is safe to grant, a resource-allocation graph finds genuine cycles, and semaphores guard a critical section two people really can hit at once.",
+    "image": "cuischeduler",
+    "categories": ["web", "systems"],
+    "stack": ["TypeScript", "Next.js", "Vercel"],
+    "badge": "OS theory, live",
+    "featured": true,
+    "links": {
+      "view": "https://cuischeduler.vercel.app/",
+      "code": "https://github.com/AreeshaKhan25/cuischeduler"
+    }
+  },
+  {
+    "name": "Campus Navigator",
+    "desc": "Multi-university, role-based campus wayfinding with a pgvector-backed RAG assistant. Live OpenStreetMap routing, step-by-step navigation with off-route detection and arrival thresholds, plus an admin route editor.",
+    "image": "campus-navigator",
+    "categories": ["mobile", "ml"],
+    "stack": ["Flutter", "Dart", "Supabase", "pgvector", "OpenStreetMap"],
+    "badge": "RAG + routing",
+    "featured": true,
+    "links": {
+      "view": "https://areeshakhan25.github.io/campus-navigator/",
+      "code": "https://github.com/AreeshaKhan25/campus-navigator"
+    }
+  },
+  {
+    "name": "AeroTAXI — React",
+    "desc": "Production-grade UK airport-transfer booking platform. React 18 and TypeScript on the front end, an Express API over Turso (libSQL), Stripe payments and a full admin back office.",
+    "image": "aerotaxi-react",
+    "categories": ["web"],
+    "stack": ["React 18", "TypeScript", "Express", "Turso", "Stripe"],
+    "badge": "Stripe payments",
+    "featured": true,
+    "links": {
+      "view": "https://aerotaxi-uk.vercel.app/",
+      "code": "https://github.com/AreeshaKhan25/AeroTaxi-React"
+    }
+  },
+  {
+    "name": "AeroTAXI — Zero-dependency PHP",
+    "desc": "The same product built a third time on purpose: classical PHP with a hand-rolled router and PDO, no framework at all. Writing this one is what taught me which parts of a framework are load-bearing and which are convenience.",
+    "image": null,
+    "cover": { "glyph": "No framework", "sub": "PHP · PDO · hand-rolled router" },
+    "categories": ["web"],
+    "stack": ["PHP", "PDO", "SQL"],
+    "badge": "Built from scratch",
+    "featured": true,
+    "links": {
+      "code": "https://github.com/AreeshaKhan25/aerotaxi-php"
+    }
+  },
+  {
+    "name": "Web Assignments",
+    "desc": "Eight responsive pages with every flexbox and grid layout written by hand. No framework, no utility classes, no build step — kept public because knowing what Tailwind does for you is worth more than knowing Tailwind.",
+    "image": "web-assignments",
+    "categories": ["web"],
+    "stack": ["HTML5", "CSS3"],
+    "badge": "8 pages, hand-written",
+    "featured": true,
+    "links": {
+      "view": "https://areeshakhan25.github.io/web-assignments/",
+      "code": "https://github.com/AreeshaKhan25/web-assignments"
+    }
+  },
+  {
+    "name": "AeroTAXI — Laravel",
+    "desc": "AeroTAXI as a server-rendered web platform on Laravel 13: Blade views, Stripe payments, an admin back office and Turso/SQLite sync.",
+    "image": null,
+    "cover": { "glyph": "AeroTAXI", "sub": "Laravel 13 · Blade · Stripe" },
+    "categories": ["web"],
+    "stack": ["Laravel 13", "PHP", "Blade", "Stripe"],
+    "featured": false,
+    "links": {
+      "code": "https://github.com/AreeshaKhan25/aerotaxi_WEB"
+    }
+  },
+  {
+    "name": "AeroTAXI — Flutter",
+    "desc": "The original airport-transfer product as a native mobile app: Flutter front end on Firebase, covering auth, the booking flow and live ride status.",
+    "image": null,
+    "cover": { "glyph": "AeroTAXI", "sub": "Flutter · Firebase" },
+    "categories": ["mobile"],
+    "stack": ["Flutter", "Dart", "Firebase"],
+    "featured": false,
+    "links": {
+      "code": "https://github.com/AreeshaKhan25/AeroTAXI"
+    }
+  },
+  {
+    "name": "User Manager",
+    "desc": "Flutter CRUD app with on-device SQLite persistence, live search and Material 3 navigation. Small on purpose — a clean reference for local-first state.",
+    "image": null,
+    "cover": { "glyph": "User Manager", "sub": "Flutter · SQLite · Material 3" },
+    "categories": ["mobile"],
+    "stack": ["Flutter", "Dart", "SQLite"],
+    "featured": false,
+    "links": {
+      "code": "https://github.com/AreeshaKhan25/user_manager"
+    }
+  },
+  {
+    "name": "FAQ Chatbot",
+    "desc": "Rule-based FAQ chatbot in Python that maps keyword intents over a JSON knowledge base, with graceful fallbacks when nothing matches. Deterministic before clever — no model required.",
+    "image": null,
+    "cover": { "glyph": "FAQ Chatbot", "sub": "Python · intent mapping" },
+    "categories": ["ml"],
+    "stack": ["Python", "JSON"],
+    "featured": false,
+    "links": {
+      "code": "https://github.com/AreeshaKhan25/chatbot-python"
+    }
+  }
+]
