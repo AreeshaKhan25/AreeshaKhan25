@@ -9,7 +9,8 @@
 <br>
 
 - 🎓 &nbsp;Final-year **BS Software Engineering** at COMSATS University Islamabad, Wah Campus
-- 🔬 &nbsp;Currently deep in **synthetic data generation**: copulas, utility scoring and privacy attacks
+- 🏁 &nbsp;Most recent build: **[UniAxis](https://github.com/AreeshaKhan25/UniAxis-Smart-Campus-Portal)** — a university portal that survives registration day, built for **CITE 2026**
+- 🔬 &nbsp;Also deep in **synthetic data generation**: copulas, utility scoring and privacy attacks
 - 💬 &nbsp;Ask me about **deadlock detection**, **Gaussian copulas**, or wiring Stripe into a Flutter app
 - 🧪 &nbsp;I like problems where the hard part is *proving* the thing works, not getting it to run
 - 🌐 &nbsp;Portfolio: **[areeshakhan25.github.io](https://areeshakhan25.github.io/)**
@@ -36,6 +37,27 @@
 <tr>
 <td width="34%" valign="top">
 
+### [UniAxis](https://github.com/AreeshaKhan25/UniAxis-Smart-Campus-Portal)
+
+</td>
+<td valign="top">
+
+Registration day is a concurrency problem wearing a web form. Fifty students hit the last seat
+in the same second, and the interesting part was never the UI — it is **proving** that exactly
+one of them gets it.
+
+Seats are claimed by a single conditional `UPDATE` behind a `CHECK` constraint and a partial
+unique index, so there is no read-then-write window to lose a race in. Fee challans carry
+CSPRNG verification codes a bank teller can check without logging in. Date sheets refuse to
+publish while a room or student clash still exists.
+
+**50 concurrent requests · 4 seats · zero overbooking** &nbsp;·&nbsp; [**Live**](https://tekknights-cite-uniportal-2.onrender.com) &nbsp;·&nbsp; [Verify a challan](https://tekknights-cite-uniportal-2.onrender.com/verify-challan) &nbsp;·&nbsp; <sub>TekKnights entry, CITE 2026</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
 ### [DataSeed](https://github.com/AreeshaKhan25/DataSeed)
 
 </td>
@@ -49,7 +71,7 @@ Train-on-synthetic/test-on-real utility, Kolmogorov Smirnov fidelity, a membersh
 attack for leakage, and a detection AUC that catches the case where every column is
 individually perfect while the joint structure is broken.
 
-**317 tests · no GPU** &nbsp;·&nbsp; [**Live**](https://dataseed.169.58.151.43.sslip.io) &nbsp;·&nbsp; [Architecture](https://github.com/AreeshaKhan25/DataSeed/blob/main/docs/01-ARCHITECTURE.md)
+**317 tests · no GPU** &nbsp;·&nbsp; [Architecture](https://github.com/AreeshaKhan25/DataSeed/blob/main/docs/01-ARCHITECTURE.md)
 
 </td>
 </tr>
@@ -136,13 +158,14 @@ Kept public because knowing what Tailwind is doing for you is worth more than kn
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/TypeScript-30%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 30 percent" />
-<img src="https://img.shields.io/badge/Dart%20%2F%20Flutter-26%25-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart and Flutter 26 percent" />
-<img src="https://img.shields.io/badge/PHP%20%2F%20Laravel-20%25-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP and Laravel 20 percent" />
-<img src="https://img.shields.io/badge/Python-12%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 12 percent" />
-<img src="https://img.shields.io/badge/HTML%20%2F%20CSS-8%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML and CSS 8 percent" />
+<img src="https://img.shields.io/badge/TypeScript-23%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 23 percent" />
+<img src="https://img.shields.io/badge/Dart%20%2F%20Flutter-20%25-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart and Flutter 20 percent" />
+<img src="https://img.shields.io/badge/Python-19%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 19 percent" />
+<img src="https://img.shields.io/badge/PHP%20%2F%20Laravel-15%25-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP and Laravel 15 percent" />
+<img src="https://img.shields.io/badge/JavaScript-11%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript 11 percent" />
+<img src="https://img.shields.io/badge/HTML%20%2F%20CSS-10%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML and CSS 10 percent" />
 
-<sub>Share of 4.7 MB of code across ten public repositories.</sub>
+<sub>Share of 6.5 MB of code across sixteen public repositories. Python includes notebooks; PHP includes Blade.</sub>
 
 <br>
 <br>
